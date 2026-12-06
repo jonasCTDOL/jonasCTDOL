@@ -19,7 +19,7 @@
 | 📍 **Localização** | Rio Grande do Sul, Brasil |
 | ⚡ **Especialidades** | Arquitetura Web, Missão Crítica, Geoprocessamento (GIS) & Data Intelligence |
 | 🛠️ **Core Stack** | `Laravel` `Python` `TypeScript` `PostgreSQL / PostGIS` `Docker` `Linux` |
-| 🌐 **Conexões** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com) [![GitHub](https://img.shields.io/badge/GitHub-jonasCTDOL-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jonasCTDOL) |
+| 🌐 **Conexões** | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jonas-spindler/) [![GitHub](https://img.shields.io/badge/GitHub-jonasCTDOL-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jonasCTDOL) |
 
 </div>
 
