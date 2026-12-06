@@ -14,12 +14,12 @@ jobs:
     name: generate-github-profile-3d-contrib
     steps:
       - name: Checkout do repositorio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
       - name: Gerar relevo 3D
-        uses: yoshi389111/github-profile-3d-contrib@0.7.1
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: jonasCTDOL
@@ -33,5 +33,9 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add -A profile-3d-contrib/
+          if git diff --cached --quiet; then
+            echo "Sem alteracoes nos SVGs; nada a comitar."
+            exit 0
+          fi
           git commit -m "Gerar arquivos 3D de contribuicao"
           git push origin main
